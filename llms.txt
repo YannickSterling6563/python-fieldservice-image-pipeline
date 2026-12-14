@@ -1,0 +1,19 @@
+# python-fieldservice-image-pipeline
+
+> Python work-order photo upload and thumbnail pipeline with dispatch follow-up decisions.
+
+## What this repository proves
+
+User outcome: A runnable upload-to-thumbnail workflow with typed work-order state and a focused test.
+Use case: field-service-photo-pipeline
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.object.put`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put, image.process
+Runnable entry points: see README.md
+Verification sources: `src/test_fieldservice_images.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
